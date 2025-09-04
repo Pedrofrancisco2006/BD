@@ -1,0 +1,12 @@
+from pyqt5_tools import uic,Qtwindgets
+
+def funcao_principal():
+    print("Teste")
+
+
+app = Qtwindgets.Qapplication([])
+formulario =uic.load.Ui("formulario.ui")
+formulario.pushButton.clicked.connect(funcao_principal)
+
+formulario.show()
+app.exec()
